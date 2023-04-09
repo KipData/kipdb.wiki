@@ -1,4 +1,3 @@
-# MemTable
 MemTable在架构图中是调用频率最高的组件，内存中将多次随机写转换为单次顺序写入，作为整合随机写入的Buffer，以及加速热数据读取的Cache，是LSM最重要的组件之一。
 
 MemTable分为其内部分为主要操作的mem_和只读且正在被转换为SSTable的immut_，Compacter会类似定时检查mem_的数据条数，当到达阈值后，通过乐观锁进行切换。
