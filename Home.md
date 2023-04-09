@@ -1,6 +1,6 @@
 KipDB是作为NewSQL的存储引擎为目的而开发的，推崇Kiss原则作为开发守则。主要参考LevelDB作为实现
 
-# 1.架构设计
+# 架构设计
 KipDB的架构图(v0.1.0)
 ![iNAl6Q.png](https://i.328888.xyz/2023/04/06/iNAl6Q.png)
 (架构图中的红色深度为调用频次)
