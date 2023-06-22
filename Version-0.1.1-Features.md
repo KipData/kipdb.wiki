@@ -7,6 +7,8 @@
 通过扩大WAL的作用范围，将Level 0-1等上层易触发Compaction的SSTable存储于DRAM中，平衡现在DRAM价格的下跌以及文中块DRAM的数据安全，在优化主要持久层读取性能瓶颈的Level 0同时，避免Level 0与Level 1频繁的多(相较于下层Level)文件Major Compaction而避免写流量。
 提高Level 0的读取速度并减少其产生Major Compaction时产生的大量冗余写流量，对SSD存储场景影响较大(可以提高使用寿命)
 
+对应PR: https://github.com/KipData/KipDB/pull/25
+
 ## 多Table实现
 参考论文：[UniKV: Toward High-Performance and Scalable KV Storage in Mixed Workloads via Unified Indexing](https://ieeexplore.ieee.org/document/9101876)
 
