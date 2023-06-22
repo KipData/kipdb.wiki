@@ -1,5 +1,5 @@
 * Level 0内存化
-* 多Table实现：SkipTable, SSTable(以有)
+* 多Table实现：SkipTable, SSTable(已有)
 
 ## Level 0内存化
 参考论文：[WAL-assisted Tiering: Painlessly Improving Your Favorite Log-Structured KV Store Instead of Building a New One](https://dl.acm.org/doi/10.1145/3422575.3422802)
