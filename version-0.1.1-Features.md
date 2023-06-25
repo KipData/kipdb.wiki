@@ -17,6 +17,17 @@ Tips：仅参考Level 0的优化，忽略论文中对其他层的读放大优化
 缓解L0层的读放大，提升L0层的查找性能。建立在Level 0内存化的基础上，通过实现SkipTable(使用SkipList作为类SSTable实现)用于重复利用Immutable并提供有序化以提高原HashTable导致的范围读取性能。
 提供多实现，以支持SSTable拓展(例：SkipTable)
 
+Task:
+* 当前SSTable抽离逻辑，将对应API抽象为trait: Table
+* Table基本API：
+  * query
+  * len
+  * size_of_disk
+  * gen
+  * level
+* Loader支持多Table类型生成(Tips: 改名为Table,且取出IoType::Mem类型)
+* 新增SkipTable: 基于内存的Table，以Immut Memtable作为Inner，进行实现(Tips: 可复用MemIter)
+
 ## Seek Compaction
 根据SSTable的seek/query miss触发的Major Compaction, 对查询场景进行优化
 
