@@ -17,7 +17,6 @@ Version是SSTable之间实现MVCC的重要组件，如名字一般：SSTables的
 旧Version通过Arc指针控制析构
 * **load_with_path:**
 通过传入的地址顺序加载VersionEdit进行状态重载
-FIXME: 对VersionEdit进行快照以缩减文件大小
 * **current:**
 获取当前最新的Version
 * **log_and_apply:**
